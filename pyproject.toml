@@ -1,0 +1,13 @@
+[project]
+name = "robotics-community-insights"
+version = "0.1.0"
+description = "Research platform for discovering trends and valuable discussions across robotics and technology communities."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Robotics Community Insights Maintainers"}]
+keywords = ["robotics", "community-insights", "trend-analysis", "reddit-api", "technology-research"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
